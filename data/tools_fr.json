@@ -3389,9 +3389,9 @@
   },
   {
     "id": "username-search-usersearch",
-    "name": "Username Search",
-    "description": "Moteur de recherche de noms d'utilisateur sur diverses plateformes.",
-    "url": "https://usersearch.org/",
+    "name": "UserSearch",
+    "description": "Recherche par pseudonyme, adresse e-mail et téléphone avec des données OSINT premium intégrées. Certaines recherches par pseudonyme sont accessibles sans compte ; un compte est nécessaire pour un accès complet et les données premium sont payantes.",
+    "url": "https://usersearch.com/",
     "category": "Usernames",
     "tags": ["username", "search", "social-media", "osint"],
     "icon": "fa-solid fa-user",
