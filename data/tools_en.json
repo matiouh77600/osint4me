@@ -3389,9 +3389,9 @@
  },
  {
    "id": "username-search-usersearch",
-   "name": "Username Search",
-   "description": "Username search engine on various platforms.",
-   "url": "https://usersearch.org/",
+   "name": "UserSearch",
+   "description": "Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.",
+   "url": "https://usersearch.com/",
    "category": "Usernames",
    "tags": "[List]",
    "icon": "fa-solid fa-user",
